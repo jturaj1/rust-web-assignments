@@ -1,0 +1,6 @@
+.envrc
+shell.nix
+target/
+.env
+static/
+.direnv/
